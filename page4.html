@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <title>감사합니다</title>
+  <style>
+    body, html {
+      margin: 0;
+      padding: 0;
+      height: 100%;
+      width: 100%;
+      overflow: hidden;
+    }
+    .background {
+      position: fixed;      
+      width: 100vw;
+      height: 100vh;
+      background: url('images/background.png') no-repeat center center/cover;
+    }
+    .moving {
+      position: fixed;
+      top: 86vh;
+      left: 100px;
+      width: 300px;
+      height: auto;
+      transform: translateX(calc(70vw - 90px)) translateY(-80px);
+      animation: moveDiagonal 10s linear forwards;
+    }
+    @keyframes moveDiagonal {
+      from {
+        transform: translateX(calc(70vw - 90px)) translateY(-80px);
+      }
+      to {
+        transform: translateX(0) translateY(0);
+      }
+    }
+  </style>
+</head>
+<body>
+  <div class="background"></div>
+  <img src="images/moving.png" class="moving" id="movingImg" />
+ <script>
+    document.addEventListener("click", () => {
+      window.location.href = "page1.html";
+    });
+  </script>
+</body>
+</html>

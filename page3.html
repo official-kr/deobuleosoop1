@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>자습실 입퇴실</title>
+<style>
+  body, html {
+    margin: 0; padding: 0; height: 100%;
+  }
+  * {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Noto Sans KR', 'Malgun Gothic', Arial, sans-serif;
+}
+  .background-container {
+    position: relative;
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+  }
+  .background-container img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+  }
+  button#back-btn {
+  position: absolute;
+  top: 24px;         /* 원하는 위치로 조정 */
+  left: 24px;        /* 원하는 위치로 조정 */
+  background: none;
+  border: none;
+  color: #580c0d;
+  font-size: 48px;   /* 원하는 크기로 조정 */
+  cursor: pointer;
+  z-index: 10;
+  padding: 0;
+  transition: color 0.2s;
+}
+button#back-btn:hover {
+  color: #a00c0d;    /* 호버 효과 추가 */
+}
+/* ...existing code... */
+.button-container {
+  position: absolute;
+  left: 50%;
+  top: 65%; /* 가운데보다 아래쪽 */
+  transform: translate(-50%, -50%);
+  display: flex;
+  flex-direction: row;
+  gap: 340px; /* 버튼 사이 간격 */
+}
+
+.custom-btn {
+  width: 450px;
+  height: 85px;
+  border: 2px solid #580c0d;  /* 빨간 테두리 */
+  color: #fff;                  /* 흰색 글씨 */
+  background: #580c0d; 
+  font-size: 23px;
+  border-radius: 9px;
+  cursor: pointer;
+  transition: background 0.2s, color 0.2s;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.custom-btn:hover {
+  background: transparent;
+  color: #580c0d;  
+  border-color: #580c0d;
+}
+/* ...existing code... */
+</style>
+</head>
+<body>
+
+
+
+<div class="background-container">
+  <img src="imageS/석관고등학교 더불어숲 (3).png" alt="자습실 배경 이미지" />
+
+  <button id="back-btn" onclick="goToPage2()">←</button>
+
+  <div class="button-container">
+    <button class="custom-btn" onclick="recordTime('입실')">입 실</button>
+    <button class="custom-btn" onclick="recordTime('퇴실')">퇴 실</button>
+  </div>
+
+  <script>
+  function goToPage2() {
+    window.location.href = "page2.html";
+  }
+  function goToPage4() {
+    window.location.href = "page4.html";
+  }
+  function recordTime(type) {
+    goToPage4();
+  }
+</script>
+</div>
